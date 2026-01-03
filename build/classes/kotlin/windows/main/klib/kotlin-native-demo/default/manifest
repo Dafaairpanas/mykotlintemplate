@@ -1,0 +1,10 @@
+abi_version=2.2.0
+builtins_platform=NATIVE
+compiler_version=2.2.20
+depends=stdlib
+ir_signature_versions=1,2
+language_features=+MultiPlatformProjects
+metadata_version=1.4.1
+native_targets=mingw_x64
+short_name=kotlin-native-demo
+unique_name=kotlin-native-demo
